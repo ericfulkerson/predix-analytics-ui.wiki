@@ -11,6 +11,6 @@ In order to run the you will need to install all of the npm and bower dependenci
 
 ## User
 
-Username: **dummyAdmin**
+**Username:** dummyAdmin
 
-Password: **password**
+**Password:** password
